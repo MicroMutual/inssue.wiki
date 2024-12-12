@@ -1,6 +1,6 @@
 - [Home]()
 - Requirements
-  - [Bare Minimum]()
+  - [Bare Minimum](https://github.com/MicroMutual/inssue/wiki/bare_minimum)
   - [Recommended]()
   - [Advanced]()
 - Client
